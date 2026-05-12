@@ -1,0 +1,86 @@
+[
+  {
+    "id": "policy-001",
+    "category": "returns",
+    "title": "Standard Returns Policy",
+    "content": "Omnia Retail accepts returns within 30 days of purchase for most products. Items must be in original condition with all packaging intact. Electronic goods carry a 14-day return window due to rapid depreciation. Clearance and sale items are final sale and cannot be returned or exchanged. To initiate a return, the customer must log into their account and select 'Start a Return' from the order history page. A prepaid returns label will be emailed within 2 business hours. Refunds are processed to the original payment method within 5-7 business days of the warehouse receiving the item.",
+    "metadata": {
+      "source": "policy",
+      "category": "returns",
+      "last_updated": "2024-11-01",
+      "version": "3.2"
+    }
+  },
+  {
+    "id": "policy-002",
+    "category": "shipping",
+    "title": "Shipping and Delivery",
+    "content": "Standard delivery takes 3-5 business days and is free on orders over \u20ac50. Express delivery (next business day) costs \u20ac9.99 and must be placed before 2pm. International shipping is available to EU countries only, taking 7-14 business days. Once dispatched, customers receive a tracking number by email. Omnia is not responsible for delays caused by carriers, customs, or force majeure events. Lost parcels (tracked as delivered but not received) must be reported within 14 days. We will file a carrier claim and dispatch a replacement within 48 hours of investigation.",
+    "metadata": {
+      "source": "policy",
+      "category": "shipping",
+      "last_updated": "2024-10-15",
+      "version": "2.8"
+    }
+  },
+  {
+    "id": "policy-003",
+    "category": "warranty",
+    "title": "Warranty and Repairs",
+    "content": "All electronics sold by Omnia Retail carry a minimum 12-month manufacturer warranty. Laptops and desktop computers carry a 24-month warranty. Warranty covers manufacturing defects and component failures under normal use. It does not cover physical damage, liquid damage, or software issues. To make a warranty claim, customers contact support with proof of purchase and a description of the fault. We arrange collection and send to the authorised repair centre. Typical repair turnaround is 10-15 business days. If unrepairable, a replacement or store credit equivalent to the purchase price is offered.",
+    "metadata": {
+      "source": "policy",
+      "category": "warranty",
+      "last_updated": "2024-09-20",
+      "version": "4.1"
+    }
+  },
+  {
+    "id": "policy-004",
+    "category": "payment",
+    "title": "Payment and Billing",
+    "content": "Omnia accepts Visa, Mastercard, American Express, PayPal, and bank transfer. Buy Now Pay Later is available via Klarna for orders over \u20ac100. All transactions are processed in EUR. Customers are charged at point of dispatch, not at point of order. If an item goes out of stock after ordering, no charge is made. Invoices are emailed automatically after dispatch. VAT receipts can be downloaded from the account order history page. Dispute a charge by contacting support within 60 days of the transaction date.",
+    "metadata": {
+      "source": "policy",
+      "category": "payment",
+      "last_updated": "2024-08-01",
+      "version": "2.0"
+    }
+  },
+  {
+    "id": "policy-005",
+    "category": "account",
+    "title": "Account Management",
+    "content": "Customers can manage their account at omnia-retail.ie/account. Password reset is self-service via the login page. Email address changes require identity verification \u2014 a code is sent to the old address. Account deletion requests are processed within 30 days under GDPR. Deleted accounts cannot be recovered. Order history is retained for 7 years for legal compliance. Suspicious activity should be reported to security@omnia-retail.ie immediately. Two-factor authentication is available and recommended for all accounts.",
+    "metadata": {
+      "source": "policy",
+      "category": "account",
+      "last_updated": "2024-07-15",
+      "version": "1.5"
+    }
+  },
+  {
+    "id": "policy-006",
+    "category": "promotions",
+    "title": "Promotions and Discount Codes",
+    "content": "Discount codes must be applied at checkout before payment is submitted. Codes cannot be applied retrospectively to completed orders. Only one discount code can be used per order. Codes cannot be combined with other promotions unless explicitly stated. Expired codes will not be reactivated under any circumstances. Loyalty points are earned at 1 point per \u20ac1 spent, excluding delivery charges. Points expire 18 months after the last transaction on the account.",
+    "metadata": {
+      "source": "policy",
+      "category": "promotions",
+      "last_updated": "2024-06-01",
+      "version": "1.2"
+    }
+  },
+  {
+    "id": "policy-007",
+    "category": "escalation",
+    "title": "Escalation and Complaints",
+    "content": "Customers who are dissatisfied with first-line support may request escalation to a senior agent. Escalation requests are acknowledged within 4 business hours. Formal complaints can be submitted via complaints@omnia-retail.ie. Complaints are investigated and a written response issued within 10 business days. If unresolved, customers may contact the European Consumer Centre. Compensation (discount codes, store credit) is at the discretion of the senior agent and is not guaranteed unless Omnia is found to be at fault.",
+    "metadata": {
+      "source": "policy",
+      "category": "escalation",
+      "last_updated": "2024-11-10",
+      "version": "1.0"
+    }
+  }
+]

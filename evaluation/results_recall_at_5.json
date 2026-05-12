@@ -1,0 +1,166 @@
+{
+  "k": 5,
+  "mean_recall": 0.65,
+  "hits": 10,
+  "total": 10,
+  "results": [
+    {
+      "query_id": "TQ-001",
+      "recall": 0.6666666666666666,
+      "retrieved": [
+        "faq_019",
+        "ticket_018",
+        "policy_001",
+        "ticket_019",
+        "policy_006"
+      ],
+      "expected": [
+        "policy_001",
+        "ticket_018",
+        "ticket_028"
+      ]
+    },
+    {
+      "query_id": "TQ-002",
+      "recall": 0.5,
+      "retrieved": [
+        "ticket_025",
+        "faq_015",
+        "ticket_036",
+        "faq_016",
+        "ticket_037"
+      ],
+      "expected": [
+        "ticket_025",
+        "ticket_040",
+        "faq_008",
+        "faq_016"
+      ]
+    },
+    {
+      "query_id": "TQ-003",
+      "recall": 0.3333333333333333,
+      "retrieved": [
+        "faq_003",
+        "faq_006",
+        "faq_019",
+        "faq_011",
+        "faq_012"
+      ],
+      "expected": [
+        "faq_006",
+        "faq_010",
+        "ticket_020"
+      ]
+    },
+    {
+      "query_id": "TQ-004",
+      "recall": 0.5,
+      "retrieved": [
+        "ticket_001",
+        "faq_001",
+        "ticket_011",
+        "ticket_016",
+        "faq_013"
+      ],
+      "expected": [
+        "ticket_016",
+        "faq_018"
+      ]
+    },
+    {
+      "query_id": "TQ-005",
+      "recall": 0.5,
+      "retrieved": [
+        "faq_017",
+        "faq_009",
+        "policy_002",
+        "faq_008",
+        "faq_018"
+      ],
+      "expected": [
+        "faq_009",
+        "ticket_019",
+        "ticket_021",
+        "faq_017"
+      ]
+    },
+    {
+      "query_id": "TQ-006",
+      "recall": 0.3333333333333333,
+      "retrieved": [
+        "ticket_015",
+        "faq_019",
+        "ticket_039",
+        "faq_017",
+        "ticket_026"
+      ],
+      "expected": [
+        "policy_006",
+        "ticket_039",
+        "ticket_023"
+      ]
+    },
+    {
+      "query_id": "TQ-007",
+      "recall": 0.6666666666666666,
+      "retrieved": [
+        "faq_015",
+        "faq_012",
+        "faq_018",
+        "ticket_024",
+        "ticket_037"
+      ],
+      "expected": [
+        "faq_012",
+        "ticket_024",
+        "ticket_038"
+      ]
+    },
+    {
+      "query_id": "TQ-008",
+      "recall": 1.0,
+      "retrieved": [
+        "faq_015",
+        "ticket_026",
+        "faq_003",
+        "faq_011",
+        "faq_017"
+      ],
+      "expected": [
+        "faq_015",
+        "ticket_026",
+        "faq_011"
+      ]
+    },
+    {
+      "query_id": "TQ-009",
+      "recall": 1.0,
+      "retrieved": [
+        "faq_020",
+        "ticket_021",
+        "faq_005",
+        "ticket_038",
+        "ticket_032"
+      ],
+      "expected": [
+        "faq_020",
+        "ticket_021"
+      ]
+    },
+    {
+      "query_id": "TQ-010",
+      "recall": 1.0,
+      "retrieved": [
+        "policy_007",
+        "faq_017",
+        "faq_013",
+        "policy_008",
+        "faq_012"
+      ],
+      "expected": [
+        "policy_007"
+      ]
+    }
+  ]
+}

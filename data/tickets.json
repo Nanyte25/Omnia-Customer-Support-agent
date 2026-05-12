@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ticket-001",
+    "category": "returns",
+    "satisfaction": 5,
+    "query": "I bought a laptop 10 days ago and the screen is flickering. Can I return it?",
+    "resolution": "Confirmed the purchase was within the 14-day electronics return window. Advised customer to initiate return via account portal. Prepaid label emailed. Full refund issued 6 days after warehouse receipt.",
+    "metadata": {
+      "source": "ticket",
+      "category": "returns",
+      "satisfaction": 5,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-002",
+    "category": "shipping",
+    "satisfaction": 4,
+    "query": "My order ORD-48291 shows delivered but I haven't received it. What do I do?",
+    "resolution": "Checked tracking \u2014 marked delivered at 14:32 the previous day. Asked customer to check with neighbours and building concierge. Customer confirmed parcel found with next-door neighbour. Resolved.",
+    "metadata": {
+      "source": "ticket",
+      "category": "shipping",
+      "satisfaction": 4,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-003",
+    "category": "warranty",
+    "satisfaction": 3,
+    "query": "My headphones stopped charging after 8 months. They're under warranty I think.",
+    "resolution": "Confirmed 12-month warranty applies. Customer provided proof of purchase. Collection arranged. Repair centre confirmed faulty charging port \u2014 manufacturing defect. Unit repaired and returned in 12 business days.",
+    "metadata": {
+      "source": "ticket",
+      "category": "warranty",
+      "satisfaction": 3,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-004",
+    "category": "returns",
+    "satisfaction": 2,
+    "query": "I ordered a monitor 35 days ago and want to return it. It's too big for my desk.",
+    "resolution": "Outside the 30-day standard return window. Policy is clear \u2014 no exceptions for change of mind. Advised customer of the policy. Customer unhappy but acknowledged terms. Suggested checking resale platforms. Escalation not requested.",
+    "metadata": {
+      "source": "ticket",
+      "category": "returns",
+      "satisfaction": 2,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-005",
+    "category": "payment",
+    "satisfaction": 5,
+    "query": "I was charged twice for my order ORD-55012. Please help.",
+    "resolution": "Verified order ORD-55012 \u2014 one confirmed charge of \u20ac349.99. Second transaction was a pre-authorisation hold that automatically released in 3-5 days. Explained the difference between a hold and a charge. Customer confirmed hold released. Resolved.",
+    "metadata": {
+      "source": "ticket",
+      "category": "payment",
+      "satisfaction": 5,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-006",
+    "category": "shipping",
+    "satisfaction": 1,
+    "query": "My express delivery didn't arrive next day. I paid \u20ac9.99 for nothing.",
+    "resolution": "Order placed at 3:15pm \u2014 after the 2pm cutoff for next-day dispatch. Delivery arrived the following day (day 2). Policy states cutoff is 2pm. Despite this being within policy, refunded delivery charge as a goodwill gesture. Customer thanked and updated satisfaction to 4 after resolution.",
+    "metadata": {
+      "source": "ticket",
+      "category": "shipping",
+      "satisfaction": 1,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-007",
+    "category": "account",
+    "satisfaction": 5,
+    "query": "I can't log in. It keeps saying my password is wrong but I know it's right.",
+    "resolution": "Advised password reset via login page. Customer completed reset, logged in successfully. Suggested enabling 2FA to prevent future lockouts. Customer enabled it.",
+    "metadata": {
+      "source": "ticket",
+      "category": "account",
+      "satisfaction": 5,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-008",
+    "category": "promotions",
+    "satisfaction": 2,
+    "query": "My discount code SAVE10 didn't work at checkout. Can you apply it now?",
+    "resolution": "Order already processed \u2014 policy does not allow retrospective code application. Investigated code validity \u2014 SAVE10 had expired 2 days prior to the order. Offered a one-time 5% credit note as goodwill. Customer accepted.",
+    "metadata": {
+      "source": "ticket",
+      "category": "promotions",
+      "satisfaction": 2,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-009",
+    "category": "warranty",
+    "satisfaction": 4,
+    "query": "My laptop keyboard has a stuck key after 18 months. Is this still under warranty?",
+    "resolution": "Laptop warranty is 24 months. Customer within warranty period. Assessed description \u2014 stuck key likely hardware defect, not physical damage. Collection arranged. Keyboard replaced under warranty. Returned in 14 days.",
+    "metadata": {
+      "source": "ticket",
+      "category": "warranty",
+      "satisfaction": 4,
+      "resolved": true
+    }
+  },
+  {
+    "id": "ticket-010",
+    "category": "returns",
+    "satisfaction": 5,
+    "query": "I want to return a tablet I bought as a gift. I don't have the original box.",
+    "resolution": "Within 30-day return window. Original packaging preferred but not mandatory if item is in resaleable condition. Customer confirmed screen unscratched, all accessories present. Return approved. Refund issued.",
+    "metadata": {
+      "source": "ticket",
+      "category": "returns",
+      "satisfaction": 5,
+      "resolved": true
+    }
+  }
+]
